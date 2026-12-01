@@ -1,0 +1,19 @@
+AirGuard AI - targeted revision
+
+Changed files:
+- templates/index.html: removed requested unnecessary panels; renamed/organized Pollution Intelligence; refined Smart Decisions; retained Environment, Prediction & Simulation, and Indoor Intelligence; reduced history to Calendar.
+- static/script.js: corrected Exposure Score target, accumulation/budget API mapping, fingerprint average rendering, monitoring-duration handling, calendar monthly rendering/field mapping, Pollution Score + event count, Smart Decisions data rendering, and indoor device recommendations.
+- app/routes.py: recalculates missing/stale-zero exposure scores for current/history responses; handles naive and timezone-aware monitoring timestamps safely.
+- app/logic.py: repairs stale-zero scores in accumulation/trend calculations and returns measured pollutant averages for fingerprint.
+- requirements.txt, README.md, .gitignore: added clean run/setup information.
+- tests/test_dashboard.py: added API smoke/response-shape tests.
+
+Not changed:
+- Environment section's layout.
+- Existing Prediction & Simulation feature set.
+- Existing database readings (preserved from the uploaded archive).
+- Existing source files unrelated to the requested fixes.
+
+Parking Model:
+- No Parking Model page, frontend implementation, or API route was present in the submitted ZIP. No fake feature was added.
+\nUser-requested update: Removed the Exposure Calendar from the dashboard navigation and page. Other sections retained.\n
